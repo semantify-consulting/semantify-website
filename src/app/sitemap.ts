@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/services`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/services/retainers`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/about-us`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/llm-info`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${BASE_URL}/works`, changeFrequency: "weekly", priority: 0.6 },
     { url: `${BASE_URL}/contact`, changeFrequency: "yearly", priority: 0.5 },
     { url: `${BASE_URL}/data-protection`, changeFrequency: "yearly", priority: 0.3 },
